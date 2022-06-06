@@ -5,10 +5,10 @@ La primera cadena se llama docstring y tiene una breve descripción de la clase.
 ### class MyNewClass:
     '''Este es un docstring. He creado una clase'''
     pass
-Cada vez que se define una clase en Python, se crea a su vez un tipo nuevo (tipo: int, float, str, list, tuple, … todos ellos están definidos en una clase).
+Cada vez que se define una clase en Python, se crea a su vez un tipo nuevo (tipo: int, float, str, list, tuple, … todos ellos están definidos en una clase).[clases](https://www.codigofuente.org/clases-objectos-python/#:~:text=Definiendo%20una%20clase%20en%20Python%20Las%20definiciones%20de,recomienda.%20Aqu%C3%AD%20hay%20una%20definici%C3%B3n%20de%20clase%20simple.)
 
 ![esquema-de-una-clase-en-Python](https://user-images.githubusercontent.com/92283236/172075171-3723f9fe-8f9f-4165-a6c4-473243f0bca6.png)
-[clases](https://www.codigofuente.org/clases-objectos-python/#:~:text=Definiendo%20una%20clase%20en%20Python%20Las%20definiciones%20de,recomienda.%20Aqu%C3%AD%20hay%20una%20definici%C3%B3n%20de%20clase%20simple.)
+
 ## Constructor de una clase en Python.
 Un constructor es un metodo especial al cual accedemos para inicializar un objeto, posee las siguientes características:
 
